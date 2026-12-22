@@ -1,0 +1,40 @@
+<!DOCTYPE html> 
+<html>
+    <head>
+        <title>Javascript</title>
+    </head>
+
+    <body>
+        <h1>Hyrje ne Javascript!</h1>
+
+        <p 
+            onmouseover="this.style.color='blue'"
+            onmouseout="this.style.color='black'"
+        id="message" style="display: none;">Old message</p>
+
+        <img id="eventImage" src="images/event1.jpg" width="300">
+
+        <button type="button" onclick="changeMessage()">Change message</button>
+
+        <select onchange="showSelection(this.value)">
+            <option value="">Choose an event</option>
+            <option value="workshop">Workshop</option>
+            <option value="hackathon">Hackathon</option>
+        </select>
+
+        <input type="text" onkeydown="console.log('A key was pressed')" >
+
+
+        <form onsubmit="showFormMessage()">
+            <input type="text" placeholder="your name">
+            <button type="submit">Submit</button>
+        </form>
+
+        <!-- <script>
+            console.log("Hello Javascript");
+        </script> -->
+
+        <!-- <script src="script.js" defer></script> -->
+        <script src="script2.js" defer></script>
+    </body>
+</html>
